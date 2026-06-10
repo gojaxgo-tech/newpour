@@ -1,0 +1,80 @@
+[
+  {
+    "id": "recipe-001",
+    "slug": "zero-proof-negroni",
+    "title": "Zero-Proof Negroni",
+    "description": "Bitter, orange-oiled, and built to survive a proper cube.",
+    "ingredients": [
+      { "amount": "1", "unit": "oz", "item": "Ghia Aperitif" },
+      { "amount": "1", "unit": "oz", "item": "Seedlip Spice 94" },
+      { "amount": "1", "unit": "oz", "item": "Wilfred's aperitif" },
+      { "amount": "1", "unit": "dash", "item": "orange bitters", "note": "NA if needed" }
+    ],
+    "steps": ["Add everything to a mixing glass with ice.", "Stir until cold and slightly diluted.", "Strain over one large cube.", "Express orange peel over the glass."],
+    "glass": "Rocks",
+    "garnish": "orange peel",
+    "difficulty": "medium",
+    "tags": ["Bitter", "Classic", "Orange"],
+    "imageUrl": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=1200&q=80",
+    "featured": true
+  },
+  {
+    "id": "recipe-002",
+    "slug": "seedlip-copper-spritz",
+    "title": "Seedlip Copper Spritz",
+    "description": "A sharper spritz for people bored by sweet bubbles.",
+    "ingredients": [
+      { "amount": "1.5", "unit": "oz", "item": "Seedlip Grove 42" },
+      { "amount": "0.75", "unit": "oz", "item": "grapefruit cordial" },
+      { "amount": "3", "unit": "oz", "item": "dry sparkling tea" },
+      { "amount": "1", "unit": "wheel", "item": "grapefruit" }
+    ],
+    "steps": ["Build Seedlip and cordial in a wine glass.", "Add ice.", "Top with sparkling tea.", "Lift once with a bar spoon and garnish."],
+    "glass": "Wine glass",
+    "garnish": "grapefruit wheel",
+    "difficulty": "easy",
+    "tags": ["Spritz", "Citrus", "Sparkling"],
+    "imageUrl": "https://images.unsplash.com/photo-1560512823-829485b8bf24?auto=format&fit=crop&w=1200&q=80",
+    "featured": false
+  },
+  {
+    "id": "recipe-003",
+    "slug": "spicy-ginger-nightcap",
+    "title": "Spicy Ginger Nightcap",
+    "description": "Dark ginger, lime, and heat. Simple enough for a weeknight, sharp enough for midnight.",
+    "ingredients": [
+      { "amount": "2", "unit": "oz", "item": "Monday Zero Alcohol Whiskey" },
+      { "amount": "0.75", "unit": "oz", "item": "lime juice" },
+      { "amount": "0.5", "unit": "oz", "item": "ginger syrup" },
+      { "amount": "2", "unit": "slices", "item": "jalapeño" },
+      { "amount": "2", "unit": "oz", "item": "soda water" }
+    ],
+    "steps": ["Muddle jalapeño lightly with ginger syrup.", "Add whiskey alternative and lime.", "Shake with ice.", "Strain into a highball over fresh ice.", "Top with soda."],
+    "glass": "Highball",
+    "garnish": "lime wheel and jalapeño",
+    "difficulty": "medium",
+    "tags": ["Ginger", "Spicy", "Highball"],
+    "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1200&q=80",
+    "featured": false
+  },
+  {
+    "id": "recipe-004",
+    "slug": "dark-and-stormless",
+    "title": "Dark & Stormless",
+    "description": "A dark and stormy riff with molasses depth, ginger bite, and no fake pirate energy.",
+    "ingredients": [
+      { "amount": "2", "unit": "oz", "item": "dark cane spirit alternative" },
+      { "amount": "0.5", "unit": "oz", "item": "lime juice" },
+      { "amount": "0.25", "unit": "oz", "item": "molasses syrup" },
+      { "amount": "4", "unit": "oz", "item": "ginger beer" },
+      { "amount": "2", "unit": "drops", "item": "saline" }
+    ],
+    "steps": ["Build cane spirit, lime, molasses, and saline in a highball.", "Add ice.", "Top with ginger beer.", "Stir gently once.", "Garnish with lime."],
+    "glass": "Highball",
+    "garnish": "lime wedge",
+    "difficulty": "easy",
+    "tags": ["Ginger", "Dark", "Long drink"],
+    "imageUrl": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1200&q=80",
+    "featured": false
+  }
+]

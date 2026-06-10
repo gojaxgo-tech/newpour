@@ -1,0 +1,295 @@
+{
+  "source": "manual_seed",
+  "note": "Sample data for database validation only.",
+  "entities": [
+    {
+      "type": "creator",
+      "name": "Maya Collins",
+      "profile": {
+        "city": "Austin",
+        "specialty": "cocktail storytelling",
+        "audience": "hospitality and nightlife"
+      },
+      "social_links": [
+        {
+          "platform": "instagram",
+          "handle": "maya.mix",
+          "url": "https://example.com/maya.mix",
+          "follower_count": 42000,
+          "source": "manual_seed",
+          "observed_at": "2026-06-09"
+        }
+      ],
+      "growth_metrics": [
+        {
+          "metric_name": "instagram_followers",
+          "metric_value": 42000,
+          "unit": "followers",
+          "measured_at": "2026-06-09",
+          "source": "manual_seed"
+        }
+      ],
+      "notes": [
+        {
+          "note_type": "opportunity",
+          "note": "Strong fit for event recap and brand collaboration tracking.",
+          "source": "manual_seed",
+          "created_at": "2026-06-09"
+        }
+      ],
+      "developments": [
+        {
+          "development_type": "creator_growth",
+          "title": "Maya Collins crosses 40k Instagram followers",
+          "summary": "Cocktail creator momentum suggests rising partnership value for Austin hospitality events.",
+          "source_name": "manual observation",
+          "source_url": "https://example.com/maya.mix",
+          "observed_at": "2026-06-09",
+          "source_confidence": 0.7,
+          "metadata": {
+            "previous_followers": 36000,
+            "current_followers": 42000
+          }
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "name": "The Copper Room",
+      "profile": {
+        "city": "Austin",
+        "format": "cocktail bar",
+        "positioning": "intimate late-night cocktail program"
+      },
+      "social_links": [
+        {
+          "platform": "instagram",
+          "handle": "copperroomatx",
+          "url": "https://example.com/copperroomatx",
+          "follower_count": 18000,
+          "source": "manual_seed",
+          "observed_at": "2026-06-09"
+        }
+      ],
+      "news_mentions": [
+        {
+          "title": "Austin cocktail bars see creator-led event growth",
+          "url": "https://example.com/austin-cocktail-events",
+          "source_name": "Example Hospitality News",
+          "published_at": "2026-06-01",
+          "summary": "The Copper Room was mentioned as a venue using creators to drive event attendance.",
+          "sentiment": "positive"
+        }
+      ],
+      "developments": [
+        {
+          "development_type": "venue_opening",
+          "title": "The Copper Room expands late-night program",
+          "summary": "Venue is increasing late-night cocktail programming and may need creator/event partners.",
+          "source_name": "Example Hospitality News",
+          "source_url": "https://example.com/austin-cocktail-events",
+          "observed_at": "2026-06-08",
+          "source_confidence": 0.65,
+          "metadata": {
+            "city": "Austin"
+          }
+        }
+      ]
+    },
+    {
+      "type": "brand",
+      "name": "New Pour Zero Proof",
+      "profile": {
+        "category": "non-alcoholic agave spirit",
+        "stage": "emerging",
+        "positioning": "modern hospitality-led alcohol-free brand"
+      },
+      "developments": [
+        {
+          "development_type": "product_launch",
+          "title": "New Pour Zero Proof launches hospitality-led tasting format",
+          "summary": "Emerging alcohol-free brand is launching a tasting format built around venues and creators.",
+          "source_name": "manual seed",
+          "source_url": "https://example.com/new-pour-zero-proof",
+          "observed_at": "2026-06-09",
+          "source_confidence": 0.6,
+          "metadata": {
+            "category": "non-alcoholic agave spirit"
+          }
+        },
+        {
+          "development_type": "retail_placement",
+          "title": "New Pour Zero Proof lands first regional retail placement",
+          "summary": "First retail placement creates distribution and partnership follow-up opportunity.",
+          "source_name": "manual seed",
+          "source_url": "https://example.com/new-pour-retail",
+          "observed_at": "2026-06-09",
+          "source_confidence": 0.55,
+          "metadata": {
+            "retailer": "regional specialty retailer"
+          }
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "name": "Summer Pour Series",
+      "profile": {
+        "city": "Austin",
+        "format": "creator-hosted tasting series",
+        "season": "summer"
+      },
+      "developments": [
+        {
+          "development_type": "event_announcement",
+          "title": "Summer Pour Series announces Austin tasting dates",
+          "summary": "Event series creates near-term opportunity for venue, creator, and brand partnership tracking.",
+          "source_name": "manual seed",
+          "source_url": "https://example.com/summer-pour-series",
+          "observed_at": "2026-06-09",
+          "source_confidence": 0.7,
+          "metadata": {
+            "city": "Austin"
+          }
+        }
+      ]
+    },
+    {
+      "type": "investor",
+      "name": "Harbor Table Ventures",
+      "profile": {
+        "focus": "hospitality and beverage",
+        "stage": "seed"
+      },
+      "developments": [
+        {
+          "development_type": "funding_announcement",
+          "title": "Harbor Table Ventures raises hospitality seed fund",
+          "summary": "New hospitality and beverage fund may signal capital flowing into emerging brands and venues.",
+          "source_name": "manual seed",
+          "source_url": "https://example.com/harbor-table-fund",
+          "observed_at": "2026-06-07",
+          "source_confidence": 0.6,
+          "metadata": {
+            "stage": "seed"
+          }
+        }
+      ]
+    },
+    {
+      "type": "hospitality_group",
+      "name": "Copper Hospitality Group",
+      "profile": {
+        "city": "Austin",
+        "venues": 3,
+        "focus": "cocktail and casual dining"
+      },
+      "developments": [
+        {
+          "development_type": "hospitality_partnership",
+          "title": "Copper Hospitality Group partners with creator-hosted tasting series",
+          "summary": "Group-level partnership may expand across multiple venues if the series performs.",
+          "source_name": "manual seed",
+          "source_url": "https://example.com/copper-partnership",
+          "observed_at": "2026-06-09",
+          "source_confidence": 0.68,
+          "metadata": {
+            "venues": 3
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "type": "creator",
+        "name": "Maya Collins"
+      },
+      "to": {
+        "type": "event",
+        "name": "Summer Pour Series"
+      },
+      "type": "hosts",
+      "description": "Creator host for tasting series.",
+      "source": "manual_seed",
+      "observed_at": "2026-06-09",
+      "confidence": 0.8
+    },
+    {
+      "from": {
+        "type": "event",
+        "name": "Summer Pour Series"
+      },
+      "to": {
+        "type": "venue",
+        "name": "The Copper Room"
+      },
+      "type": "held_at",
+      "description": "Event series hosted at venue.",
+      "source": "manual_seed",
+      "observed_at": "2026-06-09",
+      "confidence": 0.9
+    },
+    {
+      "from": {
+        "type": "brand",
+        "name": "New Pour Zero Proof"
+      },
+      "to": {
+        "type": "event",
+        "name": "Summer Pour Series"
+      },
+      "type": "sponsors",
+      "description": "Brand sponsor for tasting series.",
+      "source": "manual_seed",
+      "observed_at": "2026-06-09",
+      "confidence": 0.75
+    },
+    {
+      "from": {
+        "type": "creator",
+        "name": "Maya Collins"
+      },
+      "to": {
+        "type": "brand",
+        "name": "New Pour Zero Proof"
+      },
+      "type": "influences",
+      "description": "Creator audience overlaps with hospitality-led non-alcoholic agave spirit launch.",
+      "source": "manual_seed",
+      "observed_at": "2026-06-09",
+      "confidence": 0.62
+    },
+    {
+      "from": {
+        "type": "hospitality_group",
+        "name": "Copper Hospitality Group"
+      },
+      "to": {
+        "type": "venue",
+        "name": "The Copper Room"
+      },
+      "type": "owns",
+      "description": "Hospitality group owns the venue.",
+      "source": "manual_seed",
+      "observed_at": "2026-06-09",
+      "confidence": 0.95
+    },
+    {
+      "from": {
+        "type": "investor",
+        "name": "Harbor Table Ventures"
+      },
+      "to": {
+        "type": "brand",
+        "name": "New Pour Zero Proof"
+      },
+      "type": "invests_in",
+      "description": "Potential investor relationship to track.",
+      "source": "manual_seed",
+      "observed_at": "2026-06-09",
+      "confidence": 0.45
+    }
+  ]
+}
